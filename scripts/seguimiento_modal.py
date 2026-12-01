@@ -20,7 +20,7 @@ import numpy as np
 from scipy.optimize import least_squares
 
 warnings.filterwarnings("ignore")
-REPO = Path(__file__).resolve().parents[1]  # carpeta paper1-tecnologicas
+REPO = Path(__file__).resolve().parents[1]  # raíz del repositorio
 ROOT = REPO
 sys.path.insert(0, str(REPO / "scripts"))
 import imu_libre as L  # noqa: E402

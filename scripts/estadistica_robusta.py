@@ -18,7 +18,7 @@ from pathlib import Path
 import numpy as np
 from scipy import stats
 
-REPO = Path(__file__).resolve().parents[1]  # carpeta paper1-tecnologicas
+REPO = Path(__file__).resolve().parents[1]  # raíz del repositorio
 ROOT = REPO
 OUT = REPO / "results"
 OUT.mkdir(exist_ok=True)

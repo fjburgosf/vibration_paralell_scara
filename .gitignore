@@ -5,5 +5,5 @@ __pycache__/
 *.mov
 build/
 dist/
-# la raíz ignora *.csv; aquí los datos sí se versionan
+# los datos CSV sí se versionan
 !*.csv

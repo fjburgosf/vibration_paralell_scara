@@ -5,8 +5,7 @@ Datos crudos, scripts de análisis, resultados y figuras del artículo sobre la 
 IMU (BNO055) y la cámara de un teléfono celular.
 
 Autores del artículo: Isaias Lazaro Charry, Luna Valentina Niebles Gil y Francisco Javier Burgos Flórez
-(Universidad Nacional de Colombia, Sede La Paz). La plataforma robótica y los datos provienen del proyecto
-[Robot-5-barras](https://github.com/Luna-stack133/Robot-5-barras).
+(Universidad Nacional de Colombia, Sede La Paz).
 
 *English summary: raw logs, video-tracking files, the run table (`data/runs.csv`), the exclusion log and all analysis
 scripts. `python scripts/run_all.py` regenerates the identification, ANOVA, paired comparisons and Figures 1–6 from the

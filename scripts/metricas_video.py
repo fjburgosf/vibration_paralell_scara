@@ -19,7 +19,7 @@ from pathlib import Path
 import numpy as np
 
 warnings.filterwarnings("ignore")
-REPO = Path(__file__).resolve().parents[1]  # carpeta paper1-tecnologicas
+REPO = Path(__file__).resolve().parents[1]  # raíz del repositorio
 ROOT = REPO
 sys.path.insert(0, str(REPO / "scripts"))
 sys.path.insert(0, str(REPO / "scripts" / "lib"))

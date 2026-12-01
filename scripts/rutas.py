@@ -1,4 +1,4 @@
-"""Rutas del repositorio (todo relativo a la carpeta paper1-tecnologicas)."""
+"""Rutas del repositorio (todo relativo a la raíz del repositorio)."""
 import os, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "data", "raw")          # S1..S4/Lecturas, video_tracking, bitacora.xlsx
