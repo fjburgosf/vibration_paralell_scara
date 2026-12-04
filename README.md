@@ -9,7 +9,7 @@ Autores del artículo: Isaias Lazaro Charry, Luna Valentina Niebles Gil y Franci
 
 | Autor | GitHub |
 |---|---|
-| Isaias Lazaro Charry | |
+| Isaias Lazaro Charry | [@ilazaro-ai](https://github.com/ilazaro-ai) |
 | Luna Valentina Niebles Gil | |
 | Francisco Javier Burgos Flórez | [@fjburgosf](https://github.com/fjburgosf) |
 
