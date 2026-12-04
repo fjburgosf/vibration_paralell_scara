@@ -7,6 +7,12 @@ IMU (BNO055) y la cámara de un teléfono celular.
 Autores del artículo: Isaias Lazaro Charry, Luna Valentina Niebles Gil y Francisco Javier Burgos Flórez
 (Universidad Nacional de Colombia, Sede La Paz).
 
+| Autor | GitHub |
+|---|---|
+| Isaias Lazaro Charry | |
+| Luna Valentina Niebles Gil | |
+| Francisco Javier Burgos Flórez | [@fjburgosf](https://github.com/fjburgosf) |
+
 *English summary: raw logs, video-tracking files, the run table (`data/runs.csv`), the exclusion log and all analysis
 scripts. `python scripts/run_all.py` regenerates the identification, ANOVA, paired comparisons and Figures 1–6 from the
 raw data; the four complementary scripts reproduce the modal tracking, the robust statistics, the model sensitivity
