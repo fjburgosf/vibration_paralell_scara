@@ -10,7 +10,7 @@ Autores del artículo: Isaias Lazaro Charry, Luna Valentina Niebles Gil y Franci
 | Autor | GitHub |
 |---|---|
 | Isaias Lazaro Charry | [@ilazaro-ai](https://github.com/ilazaro-ai) |
-| Luna Valentina Niebles Gil | |
+| Luna Valentina Niebles Gil | [@lniebles13](https://github.com/lniebles13) |
 | Francisco Javier Burgos Flórez | [@fjburgosf](https://github.com/fjburgosf) |
 
 *English summary: raw logs, video-tracking files, the run table (`data/runs.csv`), the exclusion log and all analysis
